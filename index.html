@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>地中海饮食指南</title>
+<style>
+  body {
+    font-family: "Microsoft YaHei", sans-serif;
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 0 15px 40px;
+    line-height: 1.6;
+    background: #f0f8f0;
+    color: #2d4a2d;
+  }
+  h1 {
+    text-align: left;
+    color: #4a7c4a;
+    margin-bottom: 0.5rem;
+  }
+  h2 {
+    color: #4a7c4a;
+    padding-left: 10px;
+    margin-top: 2.5rem;
+    margin-bottom: 1rem;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #f5fbf5;
+    box-shadow: 0 0 8px #c8e6c8;
+    border-radius: 8px;
+    overflow: hidden;
+  }
+  thead {
+    background: #66bb6a;
+    color: #fff;
+  }
+  th, td {
+    border: 1px solid #a5d6a7;
+    padding: 10px 12px;
+    vertical-align: top;
+  }
+  th {
+    text-align: left;
+    font-weight: 600;
+  }
+  td {
+    font-size: 0.95em;
+    color: #2d4a2d;
+  }
+  tbody tr:hover {
+    background-color: #e8f5e9;
+  }
+  .intro {
+    background: #f5fbf5;
+    border-left: 5px solid #66bb6a;
+    padding: 15px 20px;
+    margin-bottom: 25px;
+    font-size: 1.1em;
+    color: #3d5a3d;
+  }
+  .emoji {
+    font-size: 1.3em;
+    margin-right: 6px;
+  }
+  ul {
+    padding-left: 18px;
+    margin: 0;
+  }
+  @media (max-width: 600px) {
+    body {
+      padding: 10px;
+      max-width: 100%;
+    }
+    table, thead, tbody, th, td, tr {
+      display: block;
+    }
+    thead tr {
+      display: none;
+    }
+    tr {
+      margin-bottom: 1.2rem;
+      background: #f5fbf5;
+      border-radius: 8px;
+      box-shadow: 0 0 5px #c8e6c8;
+      padding: 10px;
+    }
+    td {
+      border: none;
+      padding-left: 50%;
+      position: relative;
+      font-size: 0.9em;
+    }
+    td::before {
+      position: absolute;
+      left: 12px;
+      top: 10px;
+      width: 45%;
+      white-space: nowrap;
+      font-weight: 600;
+      color: #4a7c4a;
+      content: attr(data-label);
+    }
+    .intro {
+      font-size: 1em;
+      padding: 12px 15px;
+    }
+  }
+  h1, h2 {
+    font-size: 1.8rem; 
+    color: #2d4a2d;
+    padding-left: 20px;
+  }
+  h1 {
+    position: relative;
+  }
+  .full-line {
+    width: 100vw;
+    margin-left: calc(-50vw + 50%);
+    border: none;
+    border-top: 2px solid #ccc;
+  }
+}
+</style>
+</head>
+<body>
+<header style="position: relative; padding-bottom: 12px; margin-bottom: 30px; text-align: center;">
+  <h0 style="font-size: 2.4em; color: #3e5e3e; font-weight: 700; position: relative; z-index: 2; display: inline-block; background: rgba(240, 248, 240, 0.3); padding: 0 12px;">
+    地中海饮食指南
+  </h0>
+  <div style="
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background-color: #66bb6a;
+    z-index: 1;
+  "></div>
+</header>
+
+<h1>🥗 地中海饮食的益处</h1>
+<div class="intro">
+地中海饮食被公认为全球最健康的饮食模式之一，连续多年被《美国新闻与世界报道》评为最佳整体饮食。<br />
+它不仅是减肥好帮手，更是心脏健康、抗炎、防慢病的科学饮食方式。
+</div>
+<table>
+  <thead>
+    <tr>
+      <th>益处</th>
+      <th>说明</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td data-label="益处">保护心脏健康</td><td data-label="说明">富含单不饱和脂肪（如橄榄油）、Omega-3，有助于降低坏胆固醇，减少心血管疾病风险</td></tr>
+    <tr><td data-label="益处">助力减重与控制体重</td><td data-label="说明">以天然食材为主，少加工食品，增强饱腹感，有利于长期体重管理</td></tr>
+    <tr><td data-label="益处">改善大脑认知功能</td><td data-label="说明">富含抗氧化物质与健康脂肪，有助于延缓认知衰退，降低老年痴呆风险</td></tr>
+    <tr><td data-label="益处">降低糖尿病风险</td><td data-label="说明">低GI饮食结构，有助于稳定血糖，提高胰岛素敏感性</td></tr>
+    <tr><td data-label="益处">抗炎与抗氧化</td><td data-label="说明">大量蔬菜、水果、坚果与橄榄油，富含多酚与维生素，减少慢性炎症</td></tr>
+    <tr><td data-label="益处">预防某些癌症</td><td data-label="说明">膳食纤维丰富，植物化学物质多，有助于降低消化道癌症风险</td></tr>
+    <tr><td data-label="益处">促进肠道健康</td><td data-label="说明">高纤维饮食+发酵乳制品，有助于肠道菌群平衡</td></tr>
+    <tr><td data-label="益处">长寿与生活质量</td><td data-label="说明">流行病学研究显示，地中海饮食与长寿及更高质量老年生活相关</td></tr>
+  </tbody>
+</table>
+
+<h2>📌 地中海饮食的基本原则</h2>
+<div class="intro">
+  地中海饮食不是一份严苛食谱，而是一种以植物为基础、适量优质蛋白、健康脂肪为核心的生活方式。<br />
+  强调食材新鲜、烹饪简单、享受美食与社交。
+</div>
+
+<table>
+  <thead>
+    <tr>
+      <th>🧩 项目分类</th>
+      <th>📖 内容说明</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td data-label="项目分类"><span class="emoji">🥗</span>饮食结构</td><td data-label="内容说明">
+      • 以<strong>蔬菜、水果、全谷物</strong>为每餐基础<br />
+      • 每天摄入<strong>坚果、豆类、橄榄油</strong>（主要脂肪来源）<br />
+      • 每周吃<strong>2~3次鱼类/海鲜</strong>，尤其是富含Omega-3的深海鱼<br />
+      • <strong>适量</strong>摄入乳制品（如酸奶、奶酪）<br />
+      • <strong>少量</strong>红肉与加工肉，尽量少吃<br />
+      • 限制添加糖与精制碳水
+    </td></tr>
+    <tr><td data-label="项目分类"><span class="emoji">🫒</span>主要脂肪来源</td><td data-label="内容说明">以<strong>橄榄油</strong>为主要烹饪与凉拌用油，替代黄油与动物油</td></tr>
+    <tr><td data-label="项目分类"><span class="emoji">🍎</span>多吃植物性食物</td><td data-label="内容说明">每天吃多种颜色的蔬菜水果，增加膳食纤维、维生素与抗氧化物质</td></tr>
+    <tr><td data-label="项目分类"><span class="emoji">🐟</span>优质蛋白来源</td><td data-label="内容说明">优先选择<strong>鱼类、海鲜、豆类、蛋类、禽类</strong>，红肉偶尔少量</td></tr>
+    <tr><td data-label="项目分类"><span class="emoji">🥛</span>乳制品</td><td data-label="内容说明">适量选择无糖酸奶、奶酪等发酵乳制品，优选低脂或天然版本</td></tr>
+    <tr><td data-label="项目分类"><span class="emoji">🍷</span>红酒（可选）</td><td data-label="内容说明">男性每天不超过1杯，女性不超过半杯，不饮酒者无需刻意饮用</td></tr>
+    <tr><td data-label="项目分类"><span class="emoji">🍽️</span>进餐方式</td><td data-label="内容说明">慢食、与家人朋友共享，注重饮食的愉悦感与节律性</td></tr>
+    <tr><td data-label="项目分类"><span class="emoji">❌</span>避免或限制</td><td data-label="内容说明">精制糖、含糖饮料、超加工食品、反式脂肪、过量红肉与加工肉</td></tr>
+    <tr><td data-label="项目分类"><span class="emoji">👤</span>适合人群</td><td data-label="内容说明">几乎所有人群，尤其适合关注心脏健康、抗衰老、减重、预防慢性病者</td></tr>
+    <tr><td data-label="项目分类"><span class="emoji">⚠️</span>注意事项</td><td data-label="内容说明">无需极端改变，可从逐步增加蔬果、用橄榄油替代炒菜油开始</td></tr>
+  </tbody>
+</table>
+
+<h2>🧬 地中海饮食中的关键营养与补充建议</h2>
+<div class="intro">
+  地中海饮食整体营养均衡丰富，但根据个人情况，可注意以下营养素的充足摄入或适当补充：
+</div>
+<table>
+  <thead>
+    <tr>
+      <th>方案</th>
+      <th>具体表现</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td data-label="方案">保证Omega-3摄入</td><td data-label="具体表现">每周吃2~3次深海鱼（如三文鱼、沙丁鱼），必要时可考虑鱼油补充剂</td></tr>
+    <tr><td data-label="方案">补钙与维生素D</td><td data-label="具体表现">乳制品、杏仁、深绿色蔬菜；日照不足者可适当补充维生素D</td></tr>
+    <tr><td data-label="方案">铁与维生素B12</td><td data-label="具体表现">红肉摄入少时，可通过蛋类、豆类、强化食品或补充剂获取</td></tr>
+    <tr><td data-label="方案">膳食纤维与益生菌</td><td data-label="具体表现">多吃全谷、豆类、发酵乳制品，有助于肠道健康</td></tr>
+  </tbody>
+</table>
+
+<h2>🥗 地中海饮食推荐食物清单（高营养密度食物）</h2>
+<table>
+  <thead>
+    <tr>
+      <th>食物</th>
+      <th>每100克主要营养特点</th>
+      <th>推荐理由</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td data-label="食物">橄榄油</td><td data-label="每100克主要营养特点">富含单不饱和脂肪酸</td><td data-label="推荐理由">主要烹饪用油，保护心血管</td></tr>
+    <tr><td data-label="食物">三文鱼</td><td data-label="每100克主要营养特点">高Omega-3，优质蛋白</td><td data-label="推荐理由">每周吃2~3次，有益心脑</td></tr>
+    <tr><td data-label="食物">沙丁鱼</td><td data-label="每100克主要营养特点">富含钙与Omega-3</td><td data-label="推荐理由">小而营养，常吃有益</td></tr>
+    <tr><td data-label="食物">杏仁</td><td data-label="每100克主要营养特点">健康脂肪+维生素E</td><td data-label="推荐理由">每天一小把，抗氧化</td></tr>
+    <tr><td data-label="食物">核桃</td><td data-label="每100克主要营养特点">富含Omega-3植物来源</td><td data-label="推荐理由">有益脑健康</td></tr>
+    <tr><td data-label="食物">希腊酸奶</td><td data-label="每100克主要营养特点">高蛋白，益生菌</td><td data-label="推荐理由">优质乳制品选择</td></tr>
+    <tr><td data-label="食物">全麦面包/糙米</td><td data-label="每100克主要营养特点">复合碳水+膳食纤维</td><td data-label="推荐理由">稳定血糖，增加饱腹</td></tr>
+    <tr><td data-label="食物">番茄</td><td data-label="每100克主要营养特点">富含番茄红素</td><td data-label="推荐理由">抗氧化明星</td></tr>
+    <tr><td data-label="食物">菠菜/羽衣甘蓝</td><td data-label="每100克主要营养特点">高钙铁维生素K</td><td data-label="推荐理由">多吃深色绿叶菜</td></tr>
+    <tr><td data-label="食物">鹰嘴豆/扁豆</td><td data-label="每100克主要营养特点">植物蛋白+纤维</td><td data-label="推荐理由">素食者的好伙伴</td></tr>
+  </tbody>
+</table>
+</body>
+</html>
